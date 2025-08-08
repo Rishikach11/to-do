@@ -1,0 +1,180 @@
+/* ==== RESET & BASE ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Ensures padding doesn't overflow */
+  font-family: 'Segoe UI', sans-serif; /* Smooth, modern font */
+}
+
+body {
+  background-color: #fdf6ee; /* Light beige background */
+  padding: 20px;
+  color: #1f1f1f; /* Dark text for good contrast */
+}
+
+/* ==== MAIN CONTAINER ==== */
+.container {
+  max-width: 400px; /* Mobile-first width */
+  margin: auto;     /* Center on page */
+}
+
+/* ==== HEADER SECTION ==== */
+header {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #888; /* Muted subtitle text */
+  margin-bottom: 10px;
+}
+
+.add-task-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 10px 16px;
+  background-color: #0f968f; /* Teal button */
+  color: white;
+  border: none;
+  border-radius: 999px; /* Pill shape */
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-task-btn:hover {
+  background-color: #0c7d78; /* Darker on hover */
+}
+
+/* ==== CALENDAR SECTION ==== */
+.calendar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.week-days,
+.dates {
+  display: flex;
+  justify-content: space-between; /* Even spacing */
+  margin-bottom: 10px;
+}
+
+.week-days span {
+  color: #777;
+  font-weight: 500;
+}
+
+.dates span {
+  padding: 8px 12px;
+  border-radius: 50%; /* Circle shape */
+  background-color: transparent;
+  color: #1f1f1f;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dates .active {
+  background-color: #fae2d3; /* Highlight selected date */
+  color: #c34c15; /* Deep orange text */
+}
+
+/* ==== TASK CARDS ==== */
+.task-list {
+  margin-top: 20px;
+}
+
+.task {
+  background-color: #ffe4c4; /* Default peach background */
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin-bottom: 15px;
+}
+
+.task h3 {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.task p {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+/* ==== RESPONSIVE DESIGN ==== */
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 10px; /* Less padding on small screens */
+  }
+
+  .add-task-btn {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+}
+    
+/* ==== MODAL ==== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: none; /* Hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 350px;
+}
+
+.modal-box h2 {
+  margin-bottom: 10px;
+}
+
+.modal-box input,
+.modal-box textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.modal-actions button:first-child {
+  background: #0f968f;
+  color: white;
+}
+
+.modal-actions button:last-child {
+  background: #eee;
+}
+
+    

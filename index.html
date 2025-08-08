@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Today</h1>
+      <p class="subtitle">Productive Day, Rishika</p>
+      <button class="add-task-btn">Add task</button>
+    </header>
+
+    <section class="calendar">
+      <h2>April, 2020</h2>
+      <div class="week-days">
+        <span>Sun</span><span>Mon</span><span>Tue</span>
+        <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div class="dates">
+        <span class="active">5</span><span>6</span><span>7</span>
+        <span>8</span><span>9</span><span>10</span><span>11</span>
+      </div>
+    </section>
+
+    <section class="task-list">
+      <!-- Tasks will go here -->
+    </section>
+  </div>
+<div class="modal-overlay" id="modal">
+  <div class="modal-box">
+    <h2>Add New Task</h2>
+    <input type="text" id="taskTitle" placeholder="Task Title">
+    <input type="text" id="taskTime" placeholder="Time (e.g. 10 PM)">
+    <textarea id="taskDesc" placeholder="Task Description (optional)"></textarea>
+    <div class="modal-actions">
+      <button onclick="addTask()">Add</button>
+      <button onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://apis.google.com/js/api.js"></script>
+
+</body>
+</html>
